@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule a Demo - GnosisRamp</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Variables and Reset */
+        :root {
+            --radius: .625rem;
+            --accent-100: #ef6f2e;
+            --accent-200: #ee6018;
+            --accent-300: #d15010;
+            --dark-base-primary: #020202;
+            --dark-base-secondary: #101010;
+            --light-base-primary: #eee;
+            --light-base-secondary: #fafafa;
+            --neutral-100: #d6d3d2;
+            --neutral-200: #ccc9c7;
+            --neutral-300: #b8b3b0;
+            --neutral-400: #a49d9a;
+            --neutral-500: #8a8380;
+            --neutral-600: #5c5855;
+            --neutral-700: #4d4947;
+            --neutral-800: #3d3a39;
+            --neutral-900: #2e2c2b;
+            --neutral-1000: #1f1d1c;
+            --spacing: .25rem;
+            color-scheme: light dark;
+
+            /* Light theme */
+            --color-background: var(--light-base-primary);
+            --color-foreground: var(--dark-base-primary);
+            --color-dark-base-primary: var(--light-base-primary);
+            --color-dark-base-secondary: var(--light-base-secondary);
+            --color-light-base-primary: var(--dark-base-primary);
+            --color-light-base-secondary: var(--dark-base-secondary);
+            --color-base-100: var(--neutral-1000);
+            --color-base-200: var(--neutral-900);
+            --color-base-300: var(--neutral-800);
+            --color-base-400: var(--neutral-700);
+            --color-base-500: var(--neutral-600);
+            --color-base-600: var(--neutral-500);
+            --color-base-700: var(--neutral-400);
+            --color-base-800: var(--neutral-300);
+            --color-base-900: var(--neutral-200);
+            --color-base-1000: var(--neutral-100);
+            --color-accent-100: var(--accent-100);
+
+            --font-geist-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+            --font-geist-mono: "SF Mono", "IBM Plex Mono", ui-monospace, Menlo, Monaco, "Cascadia Code", "Source Code Pro", Consolas, monospace;
+        }
+
+        *,
+        ::backdrop,
+        :after,
+        :before {
+            box-sizing: border-box;
+            border: 0 solid;
+            margin: 0;
+            padding: 0;
+        }
+
+        * {
+            border-color: var(--color-base-800);
+            outline-color: var(--color-base-800);
+        }
+
+        *::selection {
+            background-color: var(--color-accent-100);
+            color: var(--color-dark-base-primary);
+        }
+
+        html {
+            -webkit-text-size-adjust: 100%;
+            tab-size: 4;
+            line-height: 1.5;
+            font-family: var(--font-geist-sans);
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: var(--color-background);
+            font-family: var(--font-geist-sans);
+            color: var(--color-foreground);
+            text-wrap: pretty;
+            text-rendering: optimizeLegibility;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            min-height: 100vh;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: calc(var(--spacing) * 5) calc(var(--spacing) * 16);
+            position: relative;
+            z-index: 10;
+            max-width: 1600px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .logo img {
+            height: 32px;
+            width: auto;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: calc(var(--spacing) * 1);
+        }
+
+        .nav-link {
+            font-size: 0.8125rem;
+            font-weight: 500;
+            color: var(--color-base-400);
+            text-decoration: none;
+            padding: calc(var(--spacing) * 2) calc(var(--spacing) * 3.5);
+            transition: color 0.15s ease;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .nav-link:hover {
+            color: var(--color-foreground);
+        }
+
+        /* Main Content */
+        main {
+            display: flex;
+            flex-direction: column;
+            row-gap: calc(var(--spacing) * 6);
+            max-width: 800px;
+            margin: 0 auto;
+            padding: calc(var(--spacing) * 12) calc(var(--spacing) * 16) calc(var(--spacing) * 16);
+            position: relative;
+        }
+
+        .label {
+            display: flex;
+            align-items: center;
+            gap: calc(var(--spacing) * 2.5);
+            font-size: 0.6875rem;
+            font-weight: 600;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--color-base-400);
+            margin-bottom: calc(var(--spacing) * 7);
+        }
+
+        .label::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--accent-100);
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 0.5;
+                transform: scale(1.1);
+            }
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 300;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+            margin-bottom: calc(var(--spacing) * 4);
+            color: var(--color-foreground);
+        }
+
+        .description {
+            font-family: var(--font-geist-mono);
+            font-size: 1rem;
+            line-height: 1.65;
+            color: var(--color-base-400);
+            margin-bottom: calc(var(--spacing) * 10);
+            max-width: 600px;
+        }
+
+        /* Form Styles */
+        .contact-form {
+            background: #f8f6f3;
+            border: 1px solid var(--color-base-900);
+            border-radius: calc(var(--spacing) * 3);
+            padding: calc(var(--spacing) * 10);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+
+        .form-group {
+            margin-bottom: calc(var(--spacing) * 6);
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.8125rem;
+            font-weight: 600;
+            color: var(--color-foreground);
+            margin-bottom: calc(var(--spacing) * 2);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: calc(var(--spacing) * 3) calc(var(--spacing) * 4);
+            font-family: var(--font-geist-sans);
+            font-size: 0.9375rem;
+            color: var(--color-foreground);
+            background: var(--color-background);
+            border: 1px solid var(--color-base-800);
+            border-radius: calc(var(--spacing) * 1.5);
+            transition: all 0.15s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--accent-100);
+            box-shadow: 0 0 0 3px rgba(239, 111, 46, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+            font-family: var(--font-geist-mono);
+        }
+
+        .form-group .required {
+            color: var(--accent-100);
+        }
+
+        .btn {
+            font-size: 0.8125rem;
+            font-weight: 500;
+            padding: calc(var(--spacing) * 3) calc(var(--spacing) * 8);
+            border-radius: calc(var(--spacing) * 1.5);
+            cursor: pointer;
+            transition: all 0.15s ease;
+            text-decoration: none;
+            display: inline-block;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            border: none;
+            font-family: var(--font-geist-sans);
+        }
+
+        .btn-primary {
+            background: var(--color-foreground);
+            color: var(--color-background);
+            border: 1px solid var(--color-foreground);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .btn-primary:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: calc(var(--spacing) * 4);
+        }
+
+        .success-message {
+            background: #f0f9f0;
+            border: 1px solid #4caf50;
+            border-radius: calc(var(--spacing) * 2);
+            padding: calc(var(--spacing) * 4);
+            margin-bottom: calc(var(--spacing) * 6);
+            color: #2e7d32;
+            font-size: 0.9375rem;
+            display: none;
+        }
+
+        .error-message {
+            background: #fff5f5;
+            border: 1px solid #f44336;
+            border-radius: calc(var(--spacing) * 2);
+            padding: calc(var(--spacing) * 4);
+            margin-bottom: calc(var(--spacing) * 6);
+            color: #c62828;
+            font-size: 0.9375rem;
+            display: none;
+        }
+
+        .loading {
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            border-top-color: var(--color-background);
+            animation: spin 0.8s linear infinite;
+            margin-right: calc(var(--spacing) * 2);
+            vertical-align: middle;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header {
+                padding: calc(var(--spacing) * 5) calc(var(--spacing) * 6);
+            }
+
+            main {
+                padding: calc(var(--spacing) * 8) calc(var(--spacing) * 6);
+            }
+
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form {
+                padding: calc(var(--spacing) * 6);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="gnosis-ramp.svg" alt="GnosisRamp">
+        </a>
+        <nav>
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="https://docs.gnosisramp.com" class="nav-link">Docs</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="label">Schedule Demo</div>
+        <h1>Let's discuss your<br>ramp integration needs</h1>
+        <p class="description">Fill out the form below and we'll get back to you within 24 hours to schedule a personalized demo.</p>
+
+        <div class="success-message" id="successMessage">
+            Thank you! We've received your request and will contact you within 24 hours.
+        </div>
+
+        <div class="error-message" id="errorMessage">
+            There was an error submitting your request. Please try again or contact us directly.
+        </div>
+
+        <form class="contact-form" id="demoForm">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="firstName">First Name <span class="required">*</span></label>
+                    <input type="text" id="firstName" name="firstName" required>
+                </div>
+                <div class="form-group">
+                    <label for="lastName">Last Name <span class="required">*</span></label>
+                    <input type="text" id="lastName" name="lastName" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="email">Email <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="company">Company <span class="required">*</span></label>
+                    <input type="text" id="company" name="company" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="role">Role <span class="required">*</span></label>
+                <select id="role" name="role" required>
+                    <option value="">Select your role</option>
+                    <option value="CTO">CTO</option>
+                    <option value="Engineering Lead">Engineering Lead</option>
+                    <option value="Product Manager">Product Manager</option>
+                    <option value="Founder">Founder</option>
+                    <option value="Developer">Developer</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="useCase">Use Case</label>
+                <textarea id="useCase" name="useCase" placeholder="Tell us about your project and what you're looking to build..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="submitBtn">
+                Submit Request
+            </button>
+        </form>
+    </main>
+
+    <script>
+        // Replace this URL with your Google Apps Script Web App URL
+        const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxnTp76aM0CldSJxE3Pl_bT6Lg3BNOQf-lXdzRDiaVHOTkBJhj6s1ojmDfE5oO4_lNSrA/exec';
+
+        const form = document.getElementById('demoForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const successMessage = document.getElementById('successMessage');
+        const errorMessage = document.getElementById('errorMessage');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            // Hide previous messages
+            successMessage.style.display = 'none';
+            errorMessage.style.display = 'none';
+
+            // Disable submit button and show loading
+            submitBtn.disabled = true;
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<span class="loading"></span>Submitting...';
+
+            // Collect form data
+            const formData = new FormData(form);
+            const data = {
+                timestamp: new Date().toISOString(),
+                firstName: formData.get('firstName'),
+                lastName: formData.get('lastName'),
+                email: formData.get('email'),
+                company: formData.get('company'),
+                role: formData.get('role'),
+                useCase: formData.get('useCase') || ''
+            };
+
+            try {
+                const response = await fetch(GOOGLE_SCRIPT_URL, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(data)
+                });
+
+                // Since we're using no-cors, we can't read the response
+                // Assume success if no error is thrown
+                successMessage.style.display = 'block';
+                form.reset();
+                
+                // Scroll to success message
+                successMessage.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            } catch (error) {
+                console.error('Error:', error);
+                errorMessage.style.display = 'block';
+                errorMessage.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            } finally {
+                // Re-enable submit button
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = originalText;
+            }
+        });
+    </script>
+</body>
+
+</html>
+

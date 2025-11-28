@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GnosisRamp - Integrate once. Launch global ramps in minutes.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="css/base.css" rel="stylesheet">
+    <link href="css/layout.css" rel="stylesheet">
+    <link href="css/header.css" rel="stylesheet">
+    <link href="css/hero.css" rel="stylesheet">
+    <link href="css/content.css" rel="stylesheet">
+    <link href="css/dashboard.css" rel="stylesheet">
+    <link href="css/footer.css" rel="stylesheet">
+    <link href="css/component-animations.css" rel="stylesheet">
+    <link href="css/animations.css" rel="stylesheet">
+    <link href="css/responsive.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <a href="#" class="logo">
+            <img src="gnosis-ramp.svg" alt="Ramp">
+        </a>
+        <nav>
+            <a href="#platform" class="nav-link">Platform</a>
+            <a href="#providers" class="nav-link">Providers</a>
+            <a href="https://gnosisramps.mintlify.app" class="nav-link">Docs</a>
+            <a href="schedule-demo.html" class="btn btn-primary">Schedule Demo</a>
+            <a href="contact.html" class="btn btn-secondary">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero">
+            <div class="hero-content">
+                <div class="label animate-on-scroll">Platform</div>
+                <h1 class="animate-on-scroll delay-100">Integrate once.<br>Launch <span class="text-carousel">
+                        <span class="carousel-track">
+                            <span>Global</span>
+                            <span>USD</span>
+                            <span>EUR</span>
+                            <span>BRL</span>
+                            <span>ARS</span>
+                            <span>Global</span>
+                        </span>
+                    </span><br>ramps in minutes.</h1>
+                <p class="subtitle animate-on-scroll delay-200">Unified orchestration platform connecting fragmented
+                    ramp providers through a single
+                    API.</p>
+                <p class="description animate-on-scroll delay-300">Add new corridors instantly, automate compliance, and
+                    scale your global coverage
+                    without writing new integration code.</p>
+
+                <div class="command-box animate-on-scroll delay-400">
+                    <div class="tabs">
+                        <button class="tab active">TypeScript</button>
+                        <button class="tab">cURL</button>
+                    </div>
+                    <div class="command-content">
+                        <div class="command">npm install @gnosisramp/sdk</div>
+                        <button class="copy-btn" aria-label="Copy command">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="decorative-elements">
+                <div class="dot dot-1"></div>
+                <div class="dot dot-2"></div>
+                <div class="dot dot-3"></div>
+                <div class="dot dot-4"></div>
+
+                <div class="line line-1"></div>
+                <div class="line line-2"></div>
+                <div class="line line-3"></div>
+                <div class="line line-4"></div>
+
+                <div class="accent-dot accent-dot-1"></div>
+                <div class="accent-dot accent-dot-2"></div>
+
+                <div class="star">✱</div>
+
+                <div class="hero-swap-container">
+                    <!-- Item 1: Code Preview -->
+                    <div class="hero-swap-item swap-item-1">
+                        <div class="code-preview">
+                            <span class="comment">// Intent-driven API</span><br>
+                            <span class="keyword">const</span> intent = <span class="keyword">await</span>
+                            gnosisRamp<br>
+                            &nbsp;&nbsp;.<span class="function">createIntent</span>({<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;source: <span class="code-carousel">
+                                <span class="code-carousel-track">
+                                    <span class="variable">cryptoAccount</span>
+                                    <span class="variable">usdcOnPolygon</span>
+                                    <span class="variable">ethOnMainnet</span>
+                                    <span class="variable">daiOnGnosis</span>
+                                    <span class="variable">cryptoAccount</span>
+                                </span>
+                            </span>,<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;destination: <span class="code-carousel">
+                                <span class="code-carousel-track">
+                                    <span class="variable">bankAccount</span>
+                                    <span class="variable">usdWireAccount</span>
+                                    <span class="variable">eurSepaAccount</span>
+                                    <span class="variable">brlPixAccount</span>
+                                    <span class="variable">bankAccount</span>
+                                </span>
+                            </span>,<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;amount: <span class="string">"100.00"</span><br>
+                            &nbsp;&nbsp;});
+                        </div>
+                    </div>
+
+                    <!-- Item 2: Dashboard Visual -->
+                    <div class="hero-swap-item swap-item-2">
+                        <div class="hero-dashboard">
+                            <div class="dashboard-header">
+                                <div class="window-dot red"></div>
+                                <div class="window-dot yellow"></div>
+                                <div class="window-dot green"></div>
+                                <div class="header-title">My Integrations</div>
+                            </div>
+                            <div class="integration-list">
+                                <!-- Noah Row (Animated) -->
+                                <div class="integration-row noah-row">
+                                    <div class="row-header">
+                                        <div class="provider-info">
+                                            <div class="provider-icon noah">
+                                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z"
+                                                        fill="currentColor" />
+                                                </svg>
+                                            </div>
+                                            <div class="provider-details">
+                                                <span class="provider-name">Noah</span>
+                                                <span class="provider-region">Global • Stablecoins</span>
+                                            </div>
+                                        </div>
+                                        <div class="status-container">
+                                            <div class="status-badge connect-btn">Connect</div>
+                                            <div class="status-badge active">
+                                                <div class="status-dot"></div>
+                                                Active
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="connection-form">
+                                        <div class="fake-input-group">
+                                            <div class="fake-label">Key</div>
+                                            <div class="fake-input"></div>
+                                        </div>
+                                        <div class="fake-input-group">
+                                            <div class="fake-label">Secret</div>
+                                            <div class="fake-input"></div>
+                                        </div>
+                                        <div class="fake-btn"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Bridge Row -->
+                                <div class="integration-row">
+                                    <div class="provider-info">
+                                        <div class="provider-icon bridge">
+                                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M4 12H20M4 12L8 8M4 12L8 16" stroke="currentColor"
+                                                    stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                                                <path d="M20 4V20" stroke="currentColor" stroke-width="3"
+                                                    stroke-linecap="round" />
+                                            </svg>
+                                        </div>
+                                        <div class="provider-details">
+                                            <span class="provider-name">Bridge</span>
+                                            <span class="provider-region">Global • Stablecoins</span>
+                                        </div>
+                                    </div>
+                                    <div class="status-badge active">
+                                        <div class="status-dot"></div>
+                                        Active
+                                    </div>
+                                </div>
+
+                                <!-- Latamex Row -->
+                                <div class="integration-row">
+                                    <div class="provider-info">
+                                        <div class="provider-icon latamex">
+                                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M4 4H12V12H20V20H12V12H4V4Z" fill="currentColor" />
+                                            </svg>
+                                        </div>
+                                        <div class="provider-details">
+                                            <span class="provider-name">Latamex</span>
+                                            <span class="provider-region">LatAm • Local</span>
+                                        </div>
+                                    </div>
+                                    <div class="status-badge active">
+                                        <div class="status-dot"></div>
+                                        Active
+                                    </div>
+                                </div>
+
+                                <!-- BRLA Digital Row -->
+                                <div class="integration-row">
+                                    <div class="provider-info">
+                                        <div class="provider-icon brla">
+                                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M2 12H22M2 6H22M2 18H22" stroke="currentColor" stroke-width="3"
+                                                    stroke-linecap="round" />
+                                            </svg>
+                                        </div>
+                                        <div class="provider-details">
+                                            <span class="provider-name">BRLA Digital</span>
+                                            <span class="provider-region">Brazil • PIX</span>
+                                        </div>
+                                    </div>
+                                    <div class="status-badge disconnected">
+                                        Disconnected
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Code Comparison -->
+        <div class="content-section">
+            <div class="label animate-on-scroll">The Problem</div>
+            <h2 class="animate-on-scroll delay-100">Traditional integration vs<br>GnosisRamp orchestration</h2>
+
+            <div class="code-comparison">
+                <div class="code-block animate-on-scroll delay-200">
+                    <div class="code-header">Traditional Integration</div>
+                    <div class="code-content">
+                        <span class="comment">// Managing multiple provider-specific logic</span><br>
+                        <span class="keyword">if</span> (country <span class="operator">===</span> <span
+                            class="string">'BR'</span> <span class="operator">&&</span> asset <span
+                            class="operator">===</span> <span class="string">'USDC'</span>) {<br>
+                        &nbsp;&nbsp;<span class="keyword">await</span> noah.<span
+                            class="function">createTransaction</span>({...})<br>
+                        &nbsp;&nbsp;<span class="comment">// Custom KYC flow handling</span><br>
+                        &nbsp;&nbsp;<span class="comment">// Provider-specific webhook parsing</span><br>
+                        &nbsp;&nbsp;<span class="comment">// Credential management</span><br>
+                        } <span class="keyword">else if</span> (country <span class="operator">===</span> <span
+                            class="string">'AR'</span>) {<br>
+                        &nbsp;&nbsp;<span class="keyword">await</span> latamex.<span
+                            class="function">createTransaction</span>({...})<br>
+                        &nbsp;&nbsp;<span class="comment">// Distinct compliance requirements</span><br>
+                        &nbsp;&nbsp;<span class="comment">// Unique webhook signatures</span><br>
+                        }<br>
+                        <span class="comment">// Complexity grows with every provider</span>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="code-block animate-on-scroll delay-300">
+                        <div class="code-header">Intent-driven API</div>
+                        <div class="code-content">
+                            <span class="comment">// Intent-driven API</span><br>
+                            <span class="keyword">const</span> intent = <span class="keyword">await</span>
+                            gnosisRamp<br>
+                            &nbsp;&nbsp;.<span class="function">createIntent</span>({<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;source: <span class="code-carousel">
+                                <span class="code-carousel-track">
+                                    <span class="variable">cryptoAccount</span>
+                                    <span class="variable">usdcOnPolygon</span>
+                                    <span class="variable">ethOnMainnet</span>
+                                    <span class="variable">daiOnGnosis</span>
+                                    <span class="variable">cryptoAccount</span>
+                                </span>
+                            </span>,<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;destination: <span class="code-carousel">
+                                <span class="code-carousel-track">
+                                    <span class="variable">bankAccount</span>
+                                    <span class="variable">usdWireAccount</span>
+                                    <span class="variable">eurSepaAccount</span>
+                                    <span class="variable">brlPixAccount</span>
+                                    <span class="variable">bankAccount</span>
+                                </span>
+                            </span>,<br>
+                            &nbsp;&nbsp;&nbsp;&nbsp;amount: <span class="string">"100.00"</span><br>
+                            &nbsp;&nbsp;});
+                        </div>
+                    </div>
+
+                    <div class="platform-handles animate-on-scroll delay-400">
+                        <h4>Platform Handles</h4>
+                        <ul>
+                            <li>Intelligent provider routing & selection</li>
+                            <li>Dynamic requirement fulfillment</li>
+                            <li>Standardized webhook events</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Why Teams Choose GnosisRamp -->
+        <div class="content-section">
+            <div class="label animate-on-scroll">Platform Capabilities</div>
+            <h2 class="animate-on-scroll delay-100">Built for teams scaling<br>globally, fast</h2>
+
+            <div class="section-grid">
+                <div class="feature-card animate-on-scroll delay-200">
+                    <h3 class="feature-title">Regulation as code</h3>
+                    <p class="feature-text">Per-jurisdiction policy packs model MiCA rules, US state MTLs, and FATF
+                        Travel Rule requirements as executable dependency graphs. The platform ensures compliant routes
+                        automatically.</p>
+                </div>
+                <div class="feature-card animate-on-scroll delay-300">
+                    <h3 class="feature-title">Provider abstraction</h3>
+                    <p class="feature-text">Normalized quotes, fees, limits, error codes, and webhook events. Seamlessly
+                        switch providers to optimize for rates or reliability. No application changes required.</p>
+                </div>
+                <div class="feature-card animate-on-scroll delay-400">
+                    <h3 class="feature-title">Durable workflows</h3>
+                    <p class="feature-text">Fault-tolerant workflows ensure compliance checks and money movement are
+                        resilient. If a process requires time, the workflow manages the wait and resumes automatically.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Direct Integration -->
+        <div class="content-section">
+            <div class="integration-grid">
+                <div class="integration-content animate-on-scroll">
+                    <div class="label">Direct Integration</div>
+                    <h2>Connect directly to providers</h2>
+                    <p class="description">Establish your own accounts with ramp providers worldwide. We'll help you
+                        build the integration code to connect them seamlessly.</p>
+                </div>
+                <div class="dashboard-visual animate-on-scroll delay-200">
+                    <div class="dashboard-card">
+                        <div class="dashboard-header">
+                            <div class="window-dot red"></div>
+                            <div class="window-dot yellow"></div>
+                            <div class="window-dot green"></div>
+                            <div class="header-title">My Integrations</div>
+                        </div>
+                        <div class="integration-list">
+                            <!-- Noah Row (Animated) -->
+                            <div class="integration-row noah-row">
+                                <div class="row-header">
+                                    <div class="provider-info">
+                                        <div class="provider-icon noah">
+                                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                                xmlns="http://www.w3.org/2000/svg">
+                                                <path
+                                                    d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z"
+                                                    fill="currentColor" />
+                                            </svg>
+                                        </div>
+                                        <div class="provider-details">
+                                            <span class="provider-name">Noah</span>
+                                            <span class="provider-region">Global • Stablecoins</span>
+                                        </div>
+                                    </div>
+                                    <div class="status-container">
+                                        <div class="status-badge connect-btn">Connect</div>
+                                        <div class="status-badge active">
+                                            <div class="status-dot"></div>
+                                            Active
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="connection-form">
+                                    <div class="fake-input-group">
+                                        <div class="fake-label">Key</div>
+                                        <div class="fake-input"></div>
+                                    </div>
+                                    <div class="fake-input-group">
+                                        <div class="fake-label">Secret</div>
+                                        <div class="fake-input"></div>
+                                    </div>
+                                    <div class="fake-btn"></div>
+                                </div>
+                            </div>
+
+                            <!-- Bridge Row -->
+                            <div class="integration-row">
+                                <div class="provider-info">
+                                    <div class="provider-icon bridge">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M4 12H20M4 12L8 8M4 12L8 16" stroke="currentColor" stroke-width="3"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M20 4V20" stroke="currentColor" stroke-width="3"
+                                                stroke-linecap="round" />
+                                        </svg>
+                                    </div>
+                                    <div class="provider-details">
+                                        <span class="provider-name">Bridge</span>
+                                        <span class="provider-region">Global • Stablecoins</span>
+                                    </div>
+                                </div>
+                                <div class="status-badge active">
+                                    <div class="status-dot"></div>
+                                    Active
+                                </div>
+                            </div>
+
+                            <!-- Latamex Row -->
+                            <div class="integration-row">
+                                <div class="provider-info">
+                                    <div class="provider-icon latamex">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M4 4H12V12H20V20H12V12H4V4Z" fill="currentColor" />
+                                        </svg>
+                                    </div>
+                                    <div class="provider-details">
+                                        <span class="provider-name">Latamex</span>
+                                        <span class="provider-region">LatAm • Local</span>
+                                    </div>
+                                </div>
+                                <div class="status-badge active">
+                                    <div class="status-dot"></div>
+                                    Active
+                                </div>
+                            </div>
+
+                            <!-- BRLA Digital Row -->
+                            <div class="integration-row">
+                                <div class="provider-info">
+                                    <div class="provider-icon brla">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M2 12H22M2 6H22M2 18H22" stroke="currentColor" stroke-width="3"
+                                                stroke-linecap="round" />
+                                        </svg>
+                                    </div>
+                                    <div class="provider-details">
+                                        <span class="provider-name">BRLA Digital</span>
+                                        <span class="provider-region">Brazil • PIX</span>
+                                    </div>
+                                </div>
+                                <div class="status-badge disconnected">
+                                    Disconnected
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Provider Ecosystem -->
+        <div class="footer-section" id="providers">
+            <div class="footer-label">Already integrated with</div>
+            <div class="providers">
+                <div class="provider-item">NOAH</div>
+                <div class="provider-item">BRLA</div>
+                <div class="provider-item">LatamEx</div>
+                <div class="provider-item">GnosisPay</div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="content-section">
+            <h2>Ready to unify your<br>ramp integrations?</h2>
+            <p class="description">Write integration code once and scale indefinitely. Enable new providers and
+                corridors through plugins without touching your core codebase.</p>
+            <div style="margin-top: calc(var(--spacing) * 8);">
+                <a href="https://gnosisramps.mintlify.app" class="btn btn-primary"
+                    style="margin-right: calc(var(--spacing) * 4);">Explore
+                    Documentation</a>
+                <a href="schedule-demo.html" class="btn btn-secondary">Schedule a Demo</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/main.js"></script></body>
+
+</html>
